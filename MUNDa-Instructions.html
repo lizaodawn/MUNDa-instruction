@@ -1424,10 +1424,11 @@ table.data-table { width:100%; border-collapse:collapse; margin:18px 0; }
       <li>Marker Shape: Select a shape from the dropdown menu.</li>
       <li>Marker Size: Enter a number to set the size. A larger number produces a larger marker.</li>
      </ul>
-     <figure><img src="img/06_fig1.png" alt="Regular Marker Settings" width="1000">
-     <figurecaption>
+     <figure>
+      <img src="img/06_fig1.png" alt="Regular Marker Settings" width="1000">
+      <figcaption>
       Marker Settings Pane for Adjusting the Appearance of Regular Markers on the Map
-     </figurecaption>
+      </figcaption>
      </figure>
      <h3 id="filter-result-marker-settings">
       Filtered Result Marker Appearance
@@ -1435,10 +1436,11 @@ table.data-table { width:100%; border-collapse:collapse; margin:18px 0; }
      <p>
       You can set a different marker style for filtered results to distinguish them from regular markers on the map. To enable these settings, tick the "Search Marker Settings" checkbox.
      </p>
-     <figure><img src="img/06_fig2.png" alt="Filtered Result Marker Settings" width="1000">
-     <figurecaption>
+     <figure>
+      <img src="img/06_fig2.png" alt="Filtered Result Marker Settings" width="1000">
+      <figcaption>
       Marker Settings Pane for Adjusting the Appearance of Filtered Result Markers on the Map
-     </figurecaption>
+      </figcaption>
      </figure>
 
      <a class="back-to-top" href="#display-settings">
@@ -1450,7 +1452,7 @@ table.data-table { width:100%; border-collapse:collapse; margin:18px 0; }
      <h2 id="exporting">
       07 Exporting Data and Maps
      </h2>
-     <p>MUNDa provides several options for exporting your data and maps. You can export the entire dataset, filtered subsets, or map images.</p>
+     <p>MUNDa provides several options for exporting your data and maps. You can export the entire dataset, filtered subsets, or the current map view as an image.</p>
      <h3 id="export-all">
       Exporting All Data
      </h3>
@@ -1461,43 +1463,70 @@ table.data-table { width:100%; border-collapse:collapse; margin:18px 0; }
      </ol>
      <figure>
       <img src="img/07_fig1.png" alt="Exporting All Data" width="1000">
-      <figurecaption>
+      <figcaption>
        Export Options for Exporting the Entire Dataset
-      </figurecaption>
+      </figcaption>
      </figure>
      <h3 id="export-subset">
       Exporting Filtered Data
      </h3>
-     <p>After applying a filter in <a href="map-search">Map Search</a>, <a href="#table-search">Table Search</a>, or <a href="time-range-search">Time Range Search</a>, you can export the filtered results as a new data layer on the map or as a file in <code>TSV</code>, <code>JSON</code>, or <code>KML</code> format. You can use these files later or integrate them with other tools.</p>
+     <p>After applying a filter in <a href="map-search">Map Search</a>, <a href="#table-search">Table Search</a>, or <a href="time-range-search">Time Range Search</a>, you can export the filtered results as a new data layer on the map or as a file for later use or integration with other tools.</p>
      <ul>
-      <li>Export as New Map Layer</li>
+      <li>Exporting Filtered Results as a New Map Layer</li>
+      <p>Each search mode offers an option to add the filtered results to the map as a new data layer.</p>
       <figure><img src="img/07_fig2.png" alt="Exporting Filtered Data as New Map Layer" width="1000">
-       <figurecaption>
-        Export as New Map Layer Option for Exporting Filtered Results in the Tag Filter Pane
-       </figurecaption>
+       <figcaption>
+        Export as New Map Layer Option in the Tag Filter Pane
+       </figcaption>
       </figure>
       <figure><img src="img/07_fig3.png" alt="Exporting Filtered Data as New Map Layer" width="1000">
-       <figurecaption>
-        Map Filter pane Export as New Map Layer Option for Exporting Filtered Results in the Map Filter Pane
-       </figurecaption>
+       <figcaption>
+        Export as New Map Layer Option in the Map Filter Pane
+       </figcaption>
        </figure>
        <figure><img src="img/07_fig4.png" alt="Exporting Filtered Data as New Map Layer" width="1000">
-       <figurecaption>
-        Table Search dialog Export as New Map Layer Option for Exporting Filtered Results in the Table Search Dialog
-       </figurecaption>
+       <figcaption>
+        Export as New Map Layer Option in the Table Search Dialog
+       </figcaption>
        </figure>
        <figure><img src="img/07_fig5.png" alt="Exporting Filtered Data as New Map Layer" width="1000">
-       <figurecaption>
-        Export as New Map Layer Option for Exporting Filtered Results in the Time Range Search Dialog
-       </figurecaption>
+       <figcaption>
+        Export as New Map Layer Option in the Time Range Search Dialog
+       </figcaption>
        </figure>
-      <li>Export as Data Files</li>
+      <li>Exporting Filtered Results as Data Files</li>
+      <p>The available file formats depend on where you apply the filter.</p>
+      <figure><img src="img/07_fig6.png" alt="Exporting Filtered Data as New Map Layer" width="1000">
+       <figcaption>
+        Export Results as TSV, JSON, or KML Options in the Tag Filter Pane
+       </figcaption>
+      </figure>
+      <figure><img src="img/07_fig7.png" alt="Exporting Filtered Data as New Map Layer" width="1000">
+       <figcaption>
+        Export Results as TSV Option in the Map Filter Pane
+       </figcaption>
+       </figure>
+       <figure><img src="img/07_fig8.png" alt="Exporting Filtered Data as New Map Layer" width="1000">
+       <figcaption>
+        Export Results as TSV or Excel Options in the Table Search Dialog
+       </figcaption>
+       </figure>
+       <figure><img src="img/07_fig9.png" alt="Exporting Filtered Data as New Map Layer" width="1000">
+       <figcaption>
+        Export Results as TSV Option in the Time Range Search Dialog
+       </figcaption>
+       </figure>
      </ul>
 
      <h3 id="export-image">
       Exporting a Map Image
      </h3>
-     
+     <P>You can export the current map view as a static image file for later reference or reuse. The image includes the base map or historical map layer, the markers of all data layers, and any heatmap or 3D bars applied to the map.</P>
+     <figure><img src="img/07_fig10.png" alt="Exporting Map Image" width="1000">
+      <figcaption>
+       Export Map Image Option for the Current Map View
+      </figcaption>
+     </figure>
      <a class="back-to-top" href="#exporting">
       ↑ Back to section top
      </a>
