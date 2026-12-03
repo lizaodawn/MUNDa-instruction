@@ -235,25 +235,25 @@ table.data-table { width:100%; border-collapse:collapse; margin:18px 0; }
      <h2 id="about-munda">
       01 About MUNDa
      </h2>
-     <p>MUNDa is a spatial analysis platform for data annotated in <strong><a href="entmarkus.xmarkus.org">ENTMARKUS</a>, </strong><strong><a href="https://comarkus.xmarkus.org/" target="_blank">COMARKUS</a></strong> and <strong><a href="https://immarkus.xmarkus.org/" target="_blank">IMMARKUS</a></strong>. It imports <code>XML</code> files exported from <strong><a href="https://xmarkus.xmarkus.org/" target="_blank">X-MARKUS</a></strong>, allowing the data to be displayed and explored in an interactive GIS environment, complete with various topographic and historical administrative layers, that preserves their context and also allows for AI-assisted analysis of the spatial data.</p>
-     <p>MUNDa also allows for the visualization of spatial data in <code>TSV</code> and similar formats.</p>
+     <p>MUNDa is a spatial analysis platform for data annotated in <strong><a href="entmarkus.xmarkus.org">ENTMARKUS</a>, </strong><strong><a href="https://comarkus.xmarkus.org/" target="_blank">COMARKUS</a></strong> and <strong><a href="https://immarkus.xmarkus.org/" target="_blank">IMMARKUS</a></strong> that has been aggregated and converted to <code>XML</code> in <strong><a href="https://xmarkus.xmarkus.org/" target="_blank">X-MARKUS</a></strong> (<a href="https://xmarkus.xmarkus.org/X-MARKUS-Instructions.html" target="_blank">X-MARKUS instructions</a>). In MUNDa users can explore data generated from text and image annotations in an interactive GIS environment that preserves context and that allows for the AI-assisted analysis of spatial data. MUNDa also includes various topographic and historical administrative layers.</p>
+     <p>With MUNDa you can also visualize spatial data in <code>TSV</code>, <code>JSON</code>, <code>EXCEL</code> formats and <code>Google Sheets</code>.</p>
      <p>For more information, source code, and citation details, visit the <strong>information</strong> section in <strong><a href="https://munda.xmarkus.org/" target="_blank">MUNDa</a></strong>.</p>
      <h3 id="the-interface">
       The Interface
      </h3>
      <p>
-      When you open <a href="https://munda.xmarkus.org/" target="_blank">MUNDa</a> in the browser, a map appears in the main content area, displaying imported data. The interface provides two main sets of controls:
+      Open <a href="https://munda.xmarkus.org/" target="_blank">MUNDa</a> in Chrome, Firefox, or Edge. the main content area shows a map of your imported data. The interface provides two main sets of controls:
      </p>
      <ul>
-      <li><strong><a href="#left-menu-bar">Left Menu bar</a></strong>: Menu buttons to import, search and export data, and to modify map symbol settings, language options, and project information.</li>
-      <li><strong><a href="#map-selection">Map Selection</a></strong>: Select a base map, show or hide historical map overlays, and adjust their opacity. Additional overlays are available through <a href="https://www.ogc.org/standards/wmts/" target="_blank">WMTS (Web Map Tile Service) services</a>.</li>
+      <li><strong><a href="#left-menu-bar">Left Menu bar</a></strong>: Import, search, and export data. Change map symbol settings, language options, and project information.</li>
+      <li><strong><a href="#map-selection">Map Selection</a></strong>: Select a base map, show or hide historical map overlays, and adjust their opacity. Add further overlays through <a href="https://www.ogc.org/standards/wmts/" target="_blank">WMTS (Web Map Tile Service) services</a>.</li>
      </ul>
      <h4 id="left-menu-bar">
       Left Menu Bar
      </h4>
      <figure><img src="img/01_fig1.png" alt="Interface Screenshot" width="1000">
      <figcaption>
-      Left Menu Bar in MUNDa interface
+      Left Menu Bar in MUNDa Interface
      </figcaption> 
      </figure>
      <p>Use the icons on the left menu bar to access the following features:</p>
@@ -298,7 +298,7 @@ table.data-table { width:100%; border-collapse:collapse; margin:18px 0; }
    <p>The map selection menu allows you to manage the base map and map overlays, independently of the data layers created from filtered records.</p>
    <figure>
       <img src="img/01_fig2.png" alt="Map Selection" width="1000">
-      <figcaption>Map Selection Menu on the Upper-Right Corner of the MUNDa Interface</figcaption>
+      <figcaption>Map Selection Menu in the Upper-Right Corner of the MUNDa Interface</figcaption>
    </figure>
    <figure>
       <video
@@ -405,12 +405,12 @@ table.data-table { width:100%; border-collapse:collapse; margin:18px 0; }
       X-MARKUS XML Files
      </h3>
      <p>
-      Prepare an <code>.xml</code> file exported from X-MARKUS containing either the complete X-MARKUS dataset or a filtered subset. In X-MARKUS, files can be exported in three ways:
+      Prepare an <code>XML</code> file exported from <a href="https://xmarkus.xmarkus.org/" target="_blank">X-MARKUS</a> containing either the complete dataset or a filtered subset. In <a href="https://xmarkus.xmarkus.org/" target="_blank">X-MARKUS</a>, files can be exported in three ways:
      </p>
      <ul>
-      <li><strong>After converting annotations</strong>: Download the complete converted dataset as an<code>.xml</code>. For more information, see <a href="https://lizaodawn.github.io/X-MARKUS-instruction/XmarkusTools/XmarkusPlatform-Help-Responsive.html#converting-annotations" target="_blank">Converting Annotations</a>.</li>
-      <li>From the <strong>Searching and Filtering</strong> interface: Apply filters to the converted dataset, then click <strong>export xml</strong> to download the current results. For more information, see <a href="https://lizaodawn.github.io/X-MARKUS-instruction/XmarkusTools/XmarkusPlatform-Help-Responsive.html#visualizing-and-exporting-filtered-annotations" target="_blank">Visualizing and Exporting Filtered Annotations</a>.</li>
-      <li>From the <strong>Visualizing Relations</strong> interface: Apply the required graph filters, then click <strong>XML</strong> to download the filtered subset. For more information, see <a href="https://lizaodawn.github.io/X-MARKUS-instruction/XmarkusTools/XmarkusPlatform-Help-Responsive.html#exporting-the-graph" target="_blank">Exporting the Graph</a>.</li>
+      <li><strong>After converting annotations</strong>: Download the complete converted dataset as an<code>XML</code>. For more information, see <a href="https://xmarkus.xmarkus.org/X-MARKUS-Instructions.html#converting-annotations" target="_blank">Converting Annotations</a>.</li>
+      <li>From the <strong>Searching and Filtering</strong> interface: Apply filters to the converted dataset, then click <strong>export xml</strong> to download the current results. For more information, see <a href="https://xmarkus.xmarkus.org/X-MARKUS-Instructions.html#visualizing-and-exporting-filtered-annotations" target="_blank">Visualizing and Exporting Filtered Annotations</a>.</li>
+      <li>From the <strong>Visualizing Relations</strong> interface: Apply the required graph filters, then click <strong>XML</strong> to download the filtered subset. For more information, see <a href="https://xmarkus.xmarkus.org/X-MARKUS-Instructions.html#exporting-the-graph" target="_blank">Exporting the Graph</a>.</li>
    </ul>
    
      <h3 id="tabular-files">
@@ -539,7 +539,7 @@ table.data-table { width:100%; border-collapse:collapse; margin:18px 0; }
       </figure>
       </li>
       <li>
-       Click <strong>Drag or click to upload a file</strong> and select your XML file.
+       Click <strong>Drag or click to upload a file</strong> and select your <code>XML</code> file.
        <figure>
          <img src="img/03_fig2.png" alt="Import XML" width="1000">
          <figcaption>
@@ -560,7 +560,11 @@ table.data-table { width:100%; border-collapse:collapse; margin:18px 0; }
        Select the coordinate source for event and/or image locations:
        <ul>
         <li><strong>Event Coordinates</strong>: Choose <strong>annotated event locations</strong> or <strong>locations recorded in the metadata</strong>.</li>
-        <li><strong>Image Coordinates</strong>: Choose from <strong>locations recorded in the metadata</strong> or a <strong>location field set by the user in the IMMARKUS data model</strong>.</li>
+        <li><strong>Image Coordinates</strong>: Choose from <strong>locations recorded in the metadata</strong> or a <strong>location field set by the user in the IMMARKUS data model</strong>.
+            <p class="notice">
+            MUNDa parses the data model's location field if one exists. Otherwise, only metadata coordinates are available. For more information about adding location fields and geo-coordinates in <a href="https://immarkus.xmarkus.org/" target="_blank">IMMARKUS</a>, see <a href="https://github.com/rsimon/immarkus/wiki/04-Designing-a-Data-Model#property-options" target="_blank">IMMARKUS Wiki - Designing a Data Model</a>.
+            </p>
+        </li>
        </ul>
        <figure>
          <img src="img/03_fig4.png" alt="Select Coordinate Source" width="1000">
@@ -602,7 +606,7 @@ table.data-table { width:100%; border-collapse:collapse; margin:18px 0; }
       <li>
          Repeat the process to import additional files as separate data layers. In the <strong>data layer panel</strong> in the lower-right corner, you can:
          <ul>
-           <li>Tick or untick a layer name to show or hide it on the map.</li>
+           <li>Tick or untick a layer name to show or hide it on the map canvas.</li>
            <figure>
             <video
                autoplay
@@ -614,7 +618,7 @@ table.data-table { width:100%; border-collapse:collapse; margin:18px 0; }
             >
             <source src="img/03_fig8.mp4" type="video/mp4">
             </video>
-            <figcaption>Toggling Data Layers On and Off on the Map</figcaption>
+            <figcaption>Toggling Data Layers On and Off on the Map Canvas</figcaption>
             </figure>
            <li>Remove the data layer by clicking the delete icon.</li>
            <figure>
@@ -673,7 +677,7 @@ table.data-table { width:100%; border-collapse:collapse; margin:18px 0; }
      <div class="clearfix">
      </div>
      <h2 id="navigating-map">
-      04 Navigating the Map
+      04 Navigating the Map Canvas
      </h2>
      <h3 id="heatmap-3d-bars">
       Showing Data Density with Heatmap and 3D Bars
@@ -766,7 +770,7 @@ table.data-table { width:100%; border-collapse:collapse; margin:18px 0; }
             <source src="img/04_fig3.mp4" type="video/mp4">
             </video>
             <figcaption>
-            Clicking a Marker on the Map to Open the Info Pane and View An Event Record at That Location
+            Clicking a Marker on the Map Canvas to Open the Info Pane and View An Event Record at That Location
             </figcaption>
             </figure>
       <figure>
@@ -785,7 +789,7 @@ table.data-table { width:100%; border-collapse:collapse; margin:18px 0; }
             </figcaption>
             </figure>
      <p>
-      For <strong>image</strong> records, the <strong>Info</strong> pane shows the image, along with the subfolder and image metadata recorded by the user. You can also highlight annotated regions according to the tags set by the user to view their properties.
+      For <strong>image</strong> records, the <strong>Info</strong> pane shows the image, along with the subfolder and image metadata recorded by the user. You can also highlight annotated regions by tagto view their properties. For more information about annotations and their properties, see <a href="https://github.com/rsimon/immarkus/wiki/05-Annotating-Images/" target="_blank">IMMARKUS Wiki - Annotating Images</a>. 
      </p>
      <figure>
             <video
@@ -799,7 +803,7 @@ table.data-table { width:100%; border-collapse:collapse; margin:18px 0; }
             <source src="img/04_fig5.mp4" type="video/mp4">
             </video>
             <figcaption>
-            Clicking a Marker on the Map to Open the Info Pane and View An Image Record at That Location
+            Clicking a Marker on the Map Canvas to Open the Info Pane and View An Image Record at That Location
             </figcaption>
             </figure>
       <figure>
@@ -828,13 +832,13 @@ table.data-table { width:100%; border-collapse:collapse; margin:18px 0; }
      <h2 id="searching-data">
       05 Searching and Filtering Data
      </h2>
-     <h3 id="map-search">Map Search</h3>
-     MUNDa provides two ways to search for records on the map: <a href="#tag-filter">Tag filters</a> and <a href="#map-filter">Map filters</a>. You can view the filtered results in different filter modes, conduct <a href="#ai-analysis">AI-assisted analysis</a> on the filtered results, and view the individual annotation information in the <strong>Info</strong> pane (for more information, see <a href="#viewing-data-point-details">Viewing Data Point Details</a>).
+     <h3 id="map-search">Map Canvas Search</h3>
+     MUNDa provides two ways to search for records: <a href="#tag-filter">Tag filters</a> and <a href="#map-filter">Map filters</a>. You can view the filtered results in different filter modes, conduct <a href="#ai-analysis">AI-assisted analysis</a> on the filtered results, and view the individual annotation information in the <strong>Info</strong> pane (for more information, see <a href="#viewing-data-point-details">Viewing Data Point Details</a>).
      <h4 id="tag-filter"> 
      Searching Imported Records with Tag Filter
      </h4>
      The Tag Filter mode provides three tabs for filtering, searching and exporting records.
-     <p>After you apply a filter, MUNDa highlights matching records on the map. When multiple records appear at a location, MUNDa groups them into a numbered cluster.</p>
+     <p>After you apply a filter, MUNDa highlights matching records on the map canvas. When multiple records appear at a location, MUNDa groups them into a numbered cluster.</p>
      <figure>
             <video
                autoplay
@@ -847,7 +851,7 @@ table.data-table { width:100%; border-collapse:collapse; margin:18px 0; }
             <source src="img/05_fig1.mp4" type="video/mp4">
             </video>
             <figcaption>
-            Applying a Tag Filter to Highlight Matching Records on the Map, with Multiple Records at the Same Location Grouped into a Numbered Cluster
+            Applying a Tag Filter to Highlight Matching Records on the Map Canvas, with Multiple Records at the Same Location Grouped into a Numbered Cluster
             </figure>
      <p>Zoom in to expand clusters into individual markers, then click a marker to view its annotation details in the Info pane.</p>
      <figure>
@@ -902,10 +906,10 @@ table.data-table { width:100%; border-collapse:collapse; margin:18px 0; }
          <li>Advanced Filtering: Use a combination of <strong>tag selections</strong> or <strong>keywords</strong> to filter records.</li>
          <ol>
             <li>Choose <strong>Hierarchy Builder</strong> or <strong>Keyword Search</strong> to build a new condition.</li>
-            <li>Select a tag category or enter a keywordfor each condition. For hierarchy builder, if the tag has a hierarchical structure, you can select subcategories level by level.</li>
+            <li>Select a tag category or enter a keyword for each condition. In hierarchy builder, you can select select subcategories level by level.</li>
             <li>Click <strong>Add to Pool</strong> to add the condition to the <strong>Filter Pool</strong>.</li>
             <li>In the <strong>Filter Pool</strong>, choose <strong>Match ANY (OR)</strong> or <strong>Match All (AND)</strong> to combine the conditions.</li>
-            <li>Click <strong>Search Data</strong> to apply the filters and view the matching records on the map.</li>
+            <li>Click <strong>Search Data</strong> to apply the filters and view the matching records on the map canvas.</li>
          </ol>
          <figure>
                <img src="img/05_fig5.png" alt="Advanced Filtering" width="1000">
@@ -913,11 +917,11 @@ table.data-table { width:100%; border-collapse:collapse; margin:18px 0; }
                 Searching for Renovation Events Caused by Violence Where the Cost Origin Is Public in the Event Subset Using the Advanced Filter
                </figcaption>
          </figure>
-         <p>You can click the <span class="material-symbols-outlined" aria-hidden="true">restart_alt</span> icon in the upper-right corner of the advanced filter section to reset the filter conditions, or click <span class="material-symbols-outlined" aria-hidden="true">location_off</span> icon to hide the markers on the map.</p>
+         <p>You can click the <span class="material-symbols-outlined" aria-hidden="true">restart_alt</span> icon in the upper-right corner of the advanced filter section to reset the filter conditions, or click <span class="material-symbols-outlined" aria-hidden="true">location_off</span> icon to hide the markers on the map canvas.</p>
          </li>
          </ul>
          <li id="tag-filter-search-tab">
-         Search Tab: In the <strong>Search Tab</strong>, you can search the entire dataset for keywords in text or image annotation tags, the full text of textual records, or image metadata. Choose one of two search modes:
+         Search Tab: In the <strong>Search Tab</strong>, you can search the entire dataset for keywords in text or image annotation tags, the full text of textual records, or the metadata of text and image data sources. Choose one of two search modes:
          <ul>
             <li>
                Annotation Tag Keyword Search: Enter a keyword to search only within text or image annotation tags, including tag categories and normalizations.
@@ -956,19 +960,19 @@ table.data-table { width:100%; border-collapse:collapse; margin:18px 0; }
                </figure>
             </li>
             
-            <p>In both modes, MUNDa displays the number of matching records and their percentage of the entire dataset below the search bar and highlights them on the map.</p>
+            <p>In both modes, MUNDa displays the number of matching records and their percentage of the entire dataset below the search bar and highlights them on the map canvas.</p>
             <p>Use the following icons to manage your search and results:</p>
             <ul>
                <li><span class="material-symbols-outlined" aria-hidden="true">search</span>: Run the search.</li>
-               <li><span class="material-symbols-outlined" aria-hidden="true">location_off</span>: Clear the marker highlights on the map.</li>
+               <li><span class="material-symbols-outlined" aria-hidden="true">location_off</span>: Clear the marker highlights on the map canvas.</li>
                <li><span class="material-symbols-outlined" aria-hidden="true">backspace</span>: Clear the keyword input.</li>
-               <li><span class="material-symbols-outlined" aria-hidden="true">layers</span>: Add the search results as a new data layer on the map.</li>
+               <li><span class="material-symbols-outlined" aria-hidden="true">layers</span>: Add the search results as a new data layer on the map canvas.</li>
             </ul>
             <p></p>
          </ul>
          </li>
          <li>
-         Export Tab: In the <strong>Export Tab</strong>, you can export filtered results as a new data layer on the map or as a file in <code>TSV</code>, <code>JSON</code>, or <code>KML</code> format. You can also export the entire dataset in <code>TSV</code> or <code>EXCEL</code> format. 
+         Export Tab: In the <strong>Export Tab</strong>, you can export filtered results as a new data layer on the map canvas or as a file in <code>TSV</code>, <code>JSON</code>, or <code>KML</code> format. You can also export the entire dataset in <code>TSV</code> or <code>EXCEL</code> format. 
          <figure>
             <video
                autoplay
@@ -981,21 +985,20 @@ table.data-table { width:100%; border-collapse:collapse; margin:18px 0; }
             <source src="img/05_fig8.mp4" type="video/mp4">
             </video>
             <figcaption>
-            Exporting Filtered Results as a New Data Layer on the Map 
-            </figcaption>
+            Exporting Filtered Results as a New Data Layer on the Map Canvas
          </li>
      </ul>
      
      <h4 id="map-filter">
       Searching Imported Records with Map Filter
      </h4>
-     <p> In the Map Filter mode, use the <strong>spatial lasso</strong><span class="mdi mdi-lasso" aria-hidden="true"></span> to draw an area on the map and filter the records within it. You can browse the matching records in either the <a href="#mapfilter-metadata-view">Metadata View</a> or the <a href="#mapfilter-event-view">Event View</a>.</p>
+     <p> In the Map Filter mode, use the <strong>spatial lasso</strong><span class="mdi mdi-lasso" aria-hidden="true"></span> to draw an area on the map canvas and filter the records within it. You can browse the matching records in either the <a href="#mapfilter-metadata-view">Metadata View</a> or the <a href="#mapfilter-event-view">Event View</a>.</p>
      <p>In <a href="#mapfilter-event-view">Event View</a>, you can also explore tag distributions through various infographics.</p>
      <ul>
       <li id="mapfilter-metadata-view">Metadata View</li>
-      <p><strong>Metadata View</strong>opens by default and lists records in reverse chronological order based on the publication year recorded in their metadata.</p>
+      <p><strong>Metadata View</strong> opens by default and lists records in descending order by the publication year recorded in their metadata.</p>
       <ol>
-         <li>Toggle on the spatial lasso <span class="mdi mdi-lasso" aria-hidden="true"></span> at the right top corner on the map.</li>
+         <li>Toggle on the spatial lasso <span class="mdi mdi-lasso" aria-hidden="true"></span> in the right top corner on the map canvas.</li>
          <li>Draw a shape around your area of interest to filter the records. The matching records appear in the timeline.</li>
          <li>Click on a record on the timeline to view its details.</li>
       </ol>
@@ -1015,7 +1018,7 @@ table.data-table { width:100%; border-collapse:collapse; margin:18px 0; }
             </figcaption>
          </figure>
       <li id="mapfilter-event-view">Event View</li>
-      <p><strong>Event View</strong> lists records in reverse chronological order based on the event time annotated by the user in <a href="comarkus.xmarkus.org" target="_blank">COMARKUS</a>. You can also explore tag distributions and further filter the records through interactive charts. For image datasets without event times, you can still use the tag statistics panel to explore tag distributions.</p>
+      <p><strong>Event View</strong> lists records in descending order by the event time annotated by the user in <a href="comarkus.xmarkus.org" target="_blank">COMARKUS</a>. You can also explore tag distributions and further filter the records through interactive charts. For image datasets without event times, you can still use the tag statistics panel to explore tag distributions.</p>
       <ol>
          <li>Click the second tab in the Map Filter pane to switch to Event View.</li>
          <figure>
@@ -1030,7 +1033,7 @@ table.data-table { width:100%; border-collapse:collapse; margin:18px 0; }
             <source src="img/05_fig10.mp4" type="video/mp4">
             </video>
             <figcaption>
-            Switching to Event View in the Map Filter Pane to Explore Tag Distributions Through Interactive Charts
+            Switching from Metadata View to Event View in the Map Filter Pane to Explore Tag Distributions Through Interactive Charts
             </figcaption>
          </figure>
          <li>Select a tag in the first tag pool to explore its distribution within the matching records. If the tags set by the user have a hierarchical structure, a new pool shows the selected tag's child categories. Continue selecting tags to explore deeper levels of the hierarchy.</li>
@@ -1107,7 +1110,7 @@ table.data-table { width:100%; border-collapse:collapse; margin:18px 0; }
       </ol>
       <p></p>
       <li>Reset</li>
-      <p>Click the <strong>Reset</strong> button to clear the current map filter  area and display all records on the map.</p>
+      <p>Click the <strong>Reset</strong> button to clear the current map filter  area and display all records on the map canvas.</p>
       <figure>
             <video
                autoplay
@@ -1120,7 +1123,7 @@ table.data-table { width:100%; border-collapse:collapse; margin:18px 0; }
             <source src="img/05_fig16.mp4" type="video/mp4">
             </video>
             <figcaption>
-            Clicking the Reset Button to Clear the Current Map Filter Area and Display All Records on the Map
+            Clicking the Reset Button to Clear the Current Map Filter Area and Display All Records on the Map Canvas
             </figcaption>
          </figure>
    </ul>
@@ -1135,7 +1138,7 @@ table.data-table { width:100%; border-collapse:collapse; margin:18px 0; }
      </p>
      <ol>
       <li>
-      Use the <strong>spatial lasso <span class="mdi mdi-lasso" aria-hidden="true"></span></strong> draw an area on the map and filter the records within it. MUNDa organizes the matching records into a structured format for the AI model and automatically adds them to the prompt.
+      Use the <strong>spatial lasso <span class="mdi mdi-lasso" aria-hidden="true"></span></strong> draw an area on the map canvas and filter the records within it. MUNDa organizes the matching records into a structured format for the AI model and automatically adds them to the prompt.
       </li>
       <figure>
             <video
@@ -1149,7 +1152,7 @@ table.data-table { width:100%; border-collapse:collapse; margin:18px 0; }
             <source src="img/05_fig17.mp4" type="video/mp4">
             </video>
             <figcaption>
-            Selecting an Area on the Map and Viewing the Automatically Generated Prompt for the Filtered Records in the AI Chatbot Panel
+            Selecting an Area on the Map Canvas and Viewing the Automatically Generated Prompt for the Filtered Records in the AI Chatbot Panel
             </figcaption>
          </figure>
       <li>
@@ -1266,7 +1269,7 @@ table.data-table { width:100%; border-collapse:collapse; margin:18px 0; }
      <h4 id="annotation-info">
       Viewing Annotation Information as Filtered Results
      </h4>
-     <p>After applying a <a href="#tag-filter">Tag filter</a> or <a href="#map-filter">Map filter</a>, records that share the same location spread out into separate markers on the map. Click a marker to view the individual record's annotation information in the <strong>Info</strong> pane.</p>
+     <p>After applying a <a href="#tag-filter">Tag filter</a> or <a href="#map-filter">Map filter</a>, records that share the same location spread out into separate markers on the map canvas. Click a marker to view the individual record's annotation information in the <strong>Info</strong> pane.</p>
      <ul>
       <li>Viewing Text Annotations in the Info Pane After Filtering Records</li>
       <figure>
@@ -1306,12 +1309,13 @@ table.data-table { width:100%; border-collapse:collapse; margin:18px 0; }
      <h3 id="table-search">
       Table Search
      </h3>
-     <p>Besides exploring records on the map, MUNDa also presents imported data as a table, giving you an alternative view of your records. In the data table, you can view record details, search and filter values by column, and export the results. You can also search the place names in the <a href="https://www.openstreetmap.org/" target="_blank">OpenStreetMap database</a>.</p>
+     <p>You can use <strong>Table Search</strong> if you prefer to view record details, search and filter values by column, and export the results from the underlying data table.</p>
+     <p>You can also search the place names in the <a href="https://www.openstreetmap.org/" target="_blank">OpenStreetMap database</a>.</p>
      <ul>
       <li>Navigating and Filtering Records in the Data Table</li>
       <P>Click the <strong>search icon</strong><span class="material-symbols-outlined" aria-hidden="true">search</span> in the left-hand toolbar to open the data table, where each row is a record and each column is a field. You can then:</P>
       <ul>
-         <li>Search the table data in the data tool. The matching records appear on the map, as in the <a href="#tag-filter-search-tab">Search Tab</a> feature in <a href="#map-search">Map Search</a>.</li>
+         <li>Search the table data in the data tool. The matching records appear on the map canvas, as in the <a href="#tag-filter-search-tab">Search Tab</a> feature in <a href="#map-search">Map Canvas Search</a>.</li>
          <figure>
             <video
                autoplay
@@ -1324,7 +1328,7 @@ table.data-table { width:100%; border-collapse:collapse; margin:18px 0; }
             <source src="img/05_fig22.mp4" type="video/mp4">
             </video>
             <figcaption>
-            Searching Within a Subset Containing Both Textual and Image Datasets for Records with "Stone" in Their Annotation Tags Using Table Search and Viewing the Filtered Results on the Map
+            Searching Within a Subset Containing Both Textual and Image Datasets for Records with "Stone" in Their Annotation Tags Using Table Search and Viewing the Filtered Results on the Map Canvas
             </figcaption>
          </figure>
          <li>Click a row to view the record's details in the <strong>Info</strong> pane.</li>
@@ -1344,7 +1348,7 @@ table.data-table { width:100%; border-collapse:collapse; margin:18px 0; }
             </figcaption>
          </figure>
          <li>Hover over a cell to preview its full content.</li>
-         <li>Type in the search field of a column to filter the table by that column's values./li>
+         <li>Type in the search field of a column to filter the table by that column's values.</li>
          <figure>
             <video
                autoplay
@@ -1373,17 +1377,17 @@ table.data-table { width:100%; border-collapse:collapse; margin:18px 0; }
             <source src="img/05_fig25.mp4" type="video/mp4">
             </video>
             <figcaption>
-            Exporting the Filtered Table of Records Containing "striped" as a New Data Layer on the Map
+            Exporting the Filtered Table of Records Containing "striped" as a New Data Layer on the Map Canvas
             </figcaption>
          </figure>
       </ul>
       <li>Searching Place Names</li>
-      <p>MUNDa integrates the <a href="https://www.openstreetmap.org/" target="_blank">OpenStreetMap database</a>, so you can search for any place name, view its location on the map, and see the details retrived from the database in the <strong>Info</strong> pane. This includes place names that appear in the data table.</p>
+      <p>MUNDa integrates the <a href="https://www.openstreetmap.org/" target="_blank">OpenStreetMap database</a>, so you can search for any place name, view its location on the map canvas, and see the details retrieved from the database in the <strong>Info</strong> pane.</p>
       <ol>
          <li>Click the <strong>search icon <span class="material-symbols-outlined" aria-hidden="true">search</span></strong> in the left-hand toolbar to open the data table dialog.</li>
          <li>In the Data Tool section, select <strong>OSM Database</strong>.</li>
          <li>Enter a place name in the search field, then press Enter or click the search button.</li>
-         <li>MUNDa marks the results on the map. Click a marker to view its details in the <strong>Info</strong> pane.</li>
+         <li>MUNDa marks the results on the map canvas. Click a marker to view its details in the <strong>Info</strong> pane.</li>
       </ol>
       <figure>
             <video
@@ -1397,7 +1401,7 @@ table.data-table { width:100%; border-collapse:collapse; margin:18px 0; }
             <source src="img/05_fig26.mp4" type="video/mp4">
             </video>
             <figcaption>
-            Searching for the Place Name "資陽" in the OpenStreetMap Database and Viewing the Results on the Map and in the Info Pane
+            Searching for the Place Name "資陽" in the OpenStreetMap Database and Viewing the Results on the Map Canvas and in the Info Pane
             </figcaption>
          </figure>
      </ul>
@@ -1412,7 +1416,7 @@ table.data-table { width:100%; border-collapse:collapse; margin:18px 0; }
      <h2 id="display-settings">
       06 Adjusting Display Settings
      </h2>
-     <p>Click the settings icon <i class="fa-solid fa-gear"></i> in the left-hand toolbar to adjust the appearance of markers on the map.</p>
+     <p>Click the settings icon <i class="fa-solid fa-gear"></i> in the left-hand toolbar to adjust the appearance of markers on the map canvas.</p>
      <h3 id="regular-marker-settings">
       Regular Marker Appearance
      </h3>
@@ -1422,24 +1426,24 @@ table.data-table { width:100%; border-collapse:collapse; margin:18px 0; }
      <ul>
       <li>Marker Color: Choose a color from the palette or enter a hex code.</li>
       <li>Marker Shape: Select a shape from the dropdown menu.</li>
-      <li>Marker Size: Enter a number to set the size. A larger number produces a larger marker.</li>
+      <li>Marker Size: Enter a number to set the size. A higher number produces a larger marker.</li>
      </ul>
      <figure>
       <img src="img/06_fig1.png" alt="Regular Marker Settings" width="1000">
       <figcaption>
-      Marker Settings Pane for Adjusting the Appearance of Regular Markers on the Map
+      Marker Settings Pane for Adjusting the Appearance of Regular Markers on the Map Canvas
       </figcaption>
      </figure>
      <h3 id="filter-result-marker-settings">
       Filtered Result Marker Appearance
      </h3>
      <p>
-      You can set a different marker style for filtered results to distinguish them from regular markers on the map. To enable these settings, tick the "Search Marker Settings" checkbox.
+      You can set a different marker style for filtered results to distinguish them from regular markers on the map canvas. To enable these settings, tick the "Search Marker Settings" checkbox.
      </p>
      <figure>
       <img src="img/06_fig2.png" alt="Filtered Result Marker Settings" width="1000">
       <figcaption>
-      Marker Settings Pane for Adjusting the Appearance of Filtered Result Markers on the Map
+      Marker Settings Pane for Adjusting the Appearance of Filtered Result Markers on the Map Canvas
       </figcaption>
      </figure>
 
@@ -1450,7 +1454,7 @@ table.data-table { width:100%; border-collapse:collapse; margin:18px 0; }
      </div>
      
      <h2 id="exporting">
-      07 Exporting Data and Maps
+      07 Exporting Data and Map Views
      </h2>
      <p>MUNDa provides several options for exporting your data and maps. You can export the entire dataset, filtered subsets, or the current map view as an image.</p>
      <h3 id="export-all">
@@ -1470,7 +1474,7 @@ table.data-table { width:100%; border-collapse:collapse; margin:18px 0; }
      <h3 id="export-subset">
       Exporting Filtered Data
      </h3>
-     <p>After applying a filter in <a href="map-search">Map Search</a>, <a href="#table-search">Table Search</a>, or <a href="time-range-search">Time Range Search</a>, you can export the filtered results as a new data layer on the map or as a file for later use or integration with other tools.</p>
+     <p>After applying a filter in <a href="#map-search">Map Canvas Search</a>, <a href="#table-search">Table Search</a>, or <a href="time-range-search">Time Range Search</a>, you can export the filtered results as a new data layer on the map canvas or as a file for later use or integration with other tools.</p>
      <ul>
       <li>Exporting Filtered Results as a New Map Layer</li>
       <p>Each search mode offers an option to add the filtered results to the map as a new data layer.</p>
@@ -1521,7 +1525,7 @@ table.data-table { width:100%; border-collapse:collapse; margin:18px 0; }
      <h3 id="export-image">
       Exporting a Map Image
      </h3>
-     <P>You can export the current map view as a static image file for later reference or reuse. The image includes the base map or historical map layer, the markers of all data layers, and any heatmap or 3D bars applied to the map.</P>
+     <P>You can export the current map view as a static image file for later reference. The image includes the base map or historical map layer, the markers of all data layers, and any heatmap or 3D bars applied to the map.</P>
      <figure><img src="img/07_fig10.png" alt="Exporting Map Image" width="1000">
       <figcaption>
        Export Map Image Option for the Current Map View
@@ -1604,7 +1608,7 @@ table.data-table { width:100%; border-collapse:collapse; margin:18px 0; }
        <details>
         <summary>
          <a href="#navigating-map">
-          04 Navigating the Map
+          04 Navigating the Map Canvas
          </a>
         </summary>
         <ul>
@@ -1631,7 +1635,7 @@ table.data-table { width:100%; border-collapse:collapse; margin:18px 0; }
         <ul>
          <li>
           <a href="#map-search">
-           Map Search
+           Map Canvas Search
           </a>
           <ul>
             <li>
@@ -1689,7 +1693,7 @@ table.data-table { width:100%; border-collapse:collapse; margin:18px 0; }
        <details>
         <summary>
          <a href="#exporting">
-          07 Exporting Data and Maps
+          07 Exporting Data and Map Views
          </a>
         </summary>
         <ul>
